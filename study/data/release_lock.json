@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-13T12:02:18.698933+00:00",
+  "pins": {
+    "core.py": "956d2f3c3a99acb5f6ffdcdfb8dcdadef9c51ceafb3daba9c6575d36457d1a04",
+    "test.py": "f161507c326b20236d58707b3b7495ab69d504bd46c33382c86aa51200470ce5",
+    "data/choices.json": "78c0700b23163bc3f6e4aedf4eae75feb5b33bf1ee942e92f082e586d1b2d45a",
+    "data/checks.json": "4da01441450750715f55f64456428cfd30022364c4b653f33fee41373ce653a5",
+    "design.md": "411c2fa9705d856b2532e9109dc5a8b22646303af6e191d83783b51ad37fd833"
+  },
+  "seed": 1833,
+  "analysis": "Primary NVAR paired capped time gain. Descriptive alternate ridge, length-two fit, and z-only replacement (last state replaced, preceding kept raw)."
+}

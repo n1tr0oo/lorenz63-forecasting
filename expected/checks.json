@@ -1,0 +1,31 @@
+{
+  "rank": 28,
+  "fitted_path_max_error": 1.3322676295501878e-14,
+  "ridge_normal_residual": 5.8917386743758225e-15,
+  "cond_design": 119939882.0956738,
+  "cond_reg": 246751697359.02032,
+  "early_raw0_fit0": 104,
+  "early_raw0_fit1": 14,
+  "early_raw1_fit0": 233,
+  "early_raw1_fit1": 161,
+  "fit_residual_p50_p95_max": [
+    0.04602143521393281,
+    0.05880669435413679,
+    0.06767716685017064
+  ],
+  "fit_error0_p50_p95_max": [
+    0.0121088074572905,
+    0.027846382408260695,
+    0.051547428055515356
+  ],
+  "fit_error0_over_threshold": 0,
+  "n_perm": 32,
+  "window_median": 3.106022007126583,
+  "window_lt2": 0.236328125,
+  "trajectory_median": 3.0329886417450815,
+  "trajectory_lt2": 0.24609375,
+  "early_analog_change": -0.064453125,
+  "bank_sd": 0.12567668224934167,
+  "bank_mean": 1.29765625,
+  "gru_repeat_fail": 4
+}

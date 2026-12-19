@@ -1,0 +1,8 @@
+regenerated/
+fresh/
+__pycache__/
+.venv/
+*.pyc
+*.log
+*.aux
+*.out
